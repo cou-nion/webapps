@@ -74,11 +74,13 @@
 
     .hero-desc {
       max-width: 560px;
-      margin: 0 auto 36px;
+      margin: 0 auto 20px;
       font-size: 15px;
       color: var(--text-muted);
       word-break: keep-all;
     }
+    .hero-desc:last-of-type { margin-bottom: 36px; }
+    .hero-desc strong { color: var(--text); font-weight: 700; }
 
     /* ── CTA block ── */
     .cta-block {
@@ -217,11 +219,14 @@
 <body>
 
   <section class="hero">
-    <div class="badge">쿠니언 · 개인정보 권리 행사</div>
     <h1>쿠팡 임직원<br><span>개인정보 처리 동의 철회</span> 신청</h1>
     <p class="hero-desc">
       쿠니언의 시정 요구에 따라 법정의무교육 내 개인정보 처리 동의가 선택 항목으로 변경되었습니다.
       이제는 동의하지 않아도 교육을 이수할 수 있습니다.
+    </p>
+    <p class="hero-desc">
+      쿠니언은 시정 이전에 교육 이수 등을 위해 <strong>불가피하게 동의했던 임직원들의 동의 철회 및 처리정지 요구</strong>를 접수하여
+      <strong>회사에 일괄 제출</strong>하고자 합니다.
     </p>
     <div class="cta-block">
       <a class="btn-primary" href="https://forms.gle/XNUfMqp9ZCmEyWsN6" target="_blank" rel="noopener">
