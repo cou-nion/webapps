@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+</head>
+<body>
+
+  <h1 id="count">불러오는 중...</h1>
+
+  <script>
+    function updateCount(data) {
+      document.getElementById("count").textContent =
+        `현재 ${data.count.toLocaleString()}명이 참여하였습니다.`;
+    }
+  </script>
+
+  <script src="https://script.google.com/macros/s/AKfycbzACvhHGmzcwrNiyeF5p-1fBCTTYZv3svgN20dKKQdGLNFm6-tKOmkaKJQVuHnkbEh9aQ/exec"></script>
+
+</body>
+</html>
